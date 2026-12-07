@@ -24,6 +24,7 @@ on:
           - zte_g7615av5
           - skyworth_sk-d849n-cu
           - zte_f7615uv3b
+          - zte_f7615mv3
           - zte_g7615v2
       wifi_driver:
         description: "Wi-Fi driver for MT7916 Wi-Fi boards (ignored for non-Wi-Fi boards)"
@@ -73,7 +74,7 @@ concurrency:
 env:
   GH_REPO: ${{ github.repository }}
   BUILD_IMAGE: ghcr.io/nattsu39/zwrt-build-env:ubuntu24.04
-  ZWRT_REPO: https://github.com/fxfall/ZWRT.git
+  ZWRT_REPO: https://github.com/liujianjun888/ZWRT.git
   ZWRT_DIR: /workdir/zwrt
   PAGES_URL: https://nattsu39.github.io/ZWRT-builder
   # Note: OpenWrt rules.mk exports CCACHE_NOCOMPRESS=true; actions/cache already compresses with zstd.
