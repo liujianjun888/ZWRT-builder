@@ -130,6 +130,16 @@
       "has_sysupgrade": true,
       "tested_by_maintainer": false,
       "note": "维护者无此真机，未实测（MT7916 Wi-Fi 6，支持 mt76/mtwifi，暂不含 FTTR mini-OLT）"
+    },
+    {
+      "slug": "zte_f7615mv3",
+      "name": "ZTE ZXHN F7615MV3 (中国移动 FTTR 主网关, 双槽 40MiB)",
+      "category": "pon-wifi",
+      "group": "pon-wifi",
+      "wifi": true,
+      "has_sysupgrade": false,
+      "tested_by_maintainer": false,
+      "note": "仅 initramfs RAM 启动；保留原厂双槽 flash 布局（不生成 sysupgrade）。MT7916 x2 (DB-DC)"
     }
   ]
 }
